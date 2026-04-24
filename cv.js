@@ -82,8 +82,8 @@ document
   .forEach((el) => timelineObserver.observe(el));
 
 // ── EMAILJS SETUP ──
-const EMAILJS_PUBLIC_KEY  = "U4VioOfaqhawllZjq";
-const EMAILJS_SERVICE_ID  = "service_y2hu9li";
+const EMAILJS_PUBLIC_KEY = "Lr3KU4J5msT59Pqmn";
+const EMAILJS_SERVICE_ID = "service_y2hu9li";
 const EMAILJS_TEMPLATE_ID = "template_fbswe0u";
 
 emailjs.init({ publicKey: EMAILJS_PUBLIC_KEY });
