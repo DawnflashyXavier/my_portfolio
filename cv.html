@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kadiri Victor — Portfolio</title>
+    <link rel="stylesheet" href="cv.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=DM+Sans:wght@300;400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  </head>
+  <gitbody>
+    <!-- ── NAVBAR ── -->
+    <nav class="navbar" id="navbar">
+      <div class="brand">
+        <div class="brand-logo">KV</div>
+        <span class="brand-name">Kadiri Victor</span>
+      </div>
+      <div class="nav-links" id="nav-links">
+        <a href="#Home"><i class="fa-solid fa-house"></i> Home</a>
+        <a href="#Skills"><i class="fa-solid fa-code"></i> Skills</a>
+        <a href="#Education"
+          ><i class="fa-solid fa-graduation-cap"></i> Education</a
+        >
+        <a href="#Projects"><i class="fa-solid fa-briefcase"></i> Projects</a>
+        <a href="#Contact"><i class="fa-solid fa-envelope"></i> Contact</a>
+      </div>
+      <div class="hamburger" onclick="toggleMenu()" aria-label="Toggle menu">
+        <i class="fa-solid fa-bars" id="menuIcon"></i>
+      </div>
+    </nav>
+
+    <!-- ── HERO ── -->
+    <section class="hero" id="Home">
+      <div class="hero-content">
+        <p class="hero-tag">👋 Welcome to my portfolio</p>
+        <h1>I'm <span class="gold">Kadiri Victor</span></h1>
+        <h2>Also known as <em>Dawnflashy Xavier</em></h2>
+        <p class="hero-role">
+          <span class="typing-text"></span><span class="cursor">|</span>
+        </p>
+        <div class="hero-cta">
+          <a href="#Projects" class="btn-primary">View My Work</a>
+          <a href="#Contact" class="btn-outline">Contact Me</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <div class="image-frame">
+          <img src="Image/me.jpg" alt="Kadiri Victor" />
+        </div>
+        <div class="hero-badge">
+          <i class="fa-solid fa-laptop-code"></i>
+          <span>Web Developer</span>
+        </div>
+      </div>
+      <div class="hero-scroll-hint">
+        <span>Scroll down</span>
+        <i class="fa-solid fa-chevron-down bounce"></i>
+      </div>
+    </section>
+
+    <!-- ── SKILLS ── -->
+    <section class="skills-section" id="Skills">
+      <div class="section-header">
+        <p class="section-tag">What I know</p>
+        <h2>My <span class="gold">Skills</span></h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-item">
+          <div class="skill-info"><span>HTML</span><span>90%</span></div>
+          <div class="skill-bar">
+            <div class="skill-fill" data-width="90"></div>
+          </div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-info"><span>CSS</span><span>85%</span></div>
+          <div class="skill-bar">
+            <div class="skill-fill" data-width="85"></div>
+          </div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-info"><span>JavaScript</span><span>60%</span></div>
+          <div class="skill-bar">
+            <div class="skill-fill" data-width="60"></div>
+          </div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-info"><span>Flutter</span><span>35%</span></div>
+          <div class="skill-bar">
+            <div class="skill-fill" data-width="35"></div>
+          </div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-info">
+            <span>Responsive Design</span><span>80%</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-fill" data-width="80"></div>
+          </div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-info">
+            <span>Video & Image Editing</span><span>50%</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-fill" data-width="50"></div>
+          </div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-info">
+            <span>React</span><span>35%</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-fill" data-width="35"></div>
+          </div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-info">
+            <span>Php/Sql Querying</span><span>50%</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-fill" data-width="50"></div>
+          </div>
+        </div>
+        
+      </div>
+      <br>
+      <span style="display: flex; justify-content: center;">Trying to be Honest and working on improving.</span>
+    </section>
+
+    <!-- ── EDUCATION ── -->
+    <section class="education-section" id="Education">
+      <div class="section-header">
+        <p class="section-tag">My background</p>
+        <h2>My <span class="gold">Education</span></h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-icon">
+            <i class="fa-solid fa-graduation-cap"></i>
+          </div>
+          <div class="timeline-content">
+            <span class="timeline-year">2018</span>
+            <h3>Baptist Model High School</h3>
+            <p>Secondary School Certificate</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-icon">
+            <i class="fa-solid fa-university"></i>
+          </div>
+          <div class="timeline-content">
+            <span class="timeline-year">2024</span>
+            <h3>University of Benin (UNIBEN)</h3>
+            <p>Bachelor of Computer Science</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-icon">
+            <i class="fa-solid fa-laptop-code"></i>
+          </div>
+          <div class="timeline-content">
+            <span class="timeline-year">2025 – Present</span>
+            <h3>NIIT Ikorodu</h3>
+            <p>Web Development Program</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── PROJECTS ── -->
+    <section class="projects-section" id="Projects">
+      <div class="section-header">
+        <p class="section-tag">What I've built</p>
+        <h2>My <span class="gold">Projects</span></h2>
+      </div>
+      <div class="projects-grid">
+        <div class="project-card">
+          <div class="project-video">
+            <video controls muted autoplay loop>
+              <source src="Image/handy.webm" />
+            </video>
+          </div>
+          <div class="project-info">
+            <h3>HandyMan Haven</h3>
+            <p>
+              A responsive website connecting homeowners with skilled handymen.
+              Built with HTML, CSS & JavaScript. Made as a practice project.
+            </p>
+            <div class="project-tags">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            </div>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-video">
+            <video controls muted autoplay loop>
+              <source src="Image/sports.webm" />
+            </video>
+          </div>
+          <div class="project-info">
+            <h3>Sports Historical</h3>
+            <p>
+              An engaging sports facts website featuring historical records and
+              achievements across multiple sports.
+            </p>
+            <div class="project-tags">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            </div>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-video">
+            <video controls muted autoplay loop>
+              <source src="Image/Handy2.webm" />
+            </video>
+          </div>
+          <div class="project-info">
+            <h3>Handy Haven</h3>
+            <p>
+              A responsive website connecting homeowners with skilled handymen.
+              Built with HTML, CSS & JavaScript. Made as a practice project.
+              Soon to be launched.
+            </p>
+            <div class="project-tags">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── CONTACT ── -->
+    <section class="contact-section" id="Contact">
+      <div class="section-header">
+        <p class="section-tag">Let's talk</p>
+        <h2>Contact <span class="gold">Me</span></h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-left">
+          <p class="contact-intro">
+            I'm open to freelance projects, collaborations, and opportunities.
+            Feel free to reach out!
+          </p>
+          <div class="contact-detail">
+            <i class="fa-solid fa-paper-plane"></i>
+            <a href="mailto:kadirivictor93@email.com"
+              >kadirivictor93@email.com</a
+            >
+          </div>
+          <div class="contact-detail">
+            <i class="fa-solid fa-phone"></i>
+            <a href="tel:+2349076550599">+234 9076550599</a>
+          </div>
+          <div class="social-icons">
+            <a href="https://wa.me/2349076550599" aria-label="Whatsapp"
+              ><i class="fa-brands fa-whatsapp"></i
+            ></a>
+            <a href="https://x.com/dawnflashy" aria-label="Twitter/X"
+              ><i class="fa-brands fa-square-x-twitter"></i
+            ></a>
+
+            <a
+              href="https://www.linkedin.com/in/dawnflashy-xavier-316401367/"
+              aria-label="LinkedIn"
+              ><i class="fa-brands fa-linkedin"></i
+            ></a>
+          </div>
+        </div>
+        <div class="contact-right">
+          <form id="contact-form" onsubmit="handleSubmit(event)">
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Enter your name"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Enter your email"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                placeholder="Type your message..."
+                required
+              ></textarea>
+            </div>
+            <button type="submit" class="btn-primary full-width">
+              <i class="fa-solid fa-paper-plane"></i> Send Message
+            </button>
+            <p class="form-success" id="form-success">
+              ✅ Message sent! I'll get back to you soon.
+            </p>
+            <p class="form-error" id="form-error">
+              ❌ Something went wrong. Please try again or email me directly.
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── FOOTER ── -->
+    <footer>
+      <p>
+        Designed & Built by <span class="gold">Kadiri Victor</span> &copy; 2025
+      </p>
+    </footer>
+
+    <script src="cv.js"></script>
+  </body>
+</html>
